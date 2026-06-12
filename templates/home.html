@@ -1,0 +1,58 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>TODO App</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>📝 Django TODO List</h1>
+
+        <form method="POST">
+            {% csrf_token %}
+            <input type="text" name="title" placeholder="Enter Task">
+            <button type="submit">Add Task</button>
+        </form>
+
+        <br>
+
+        {% for task in tasks %}
+        <div class="task">
+
+            <h3>{{ task.title }}</h3>
+
+            {% if task.completed %}
+            <p class="completed">✅ Completed</p>
+            {% else %}
+            <p class="pending">⏳ Pending</p>
+            {% endif %}<a href="{% url 'complete_task' task.id %}">
+                ✅ Complete
+            </a>
+
+            &nbsp;&nbsp;
+            <a href="{% url 'edit_task' task.id %}">
+                ✏ Edit
+            </a>
+
+            &nbsp;&nbsp;
+
+
+            <a href="{% url 'delete_task' task.id %}">🗑 Delete</a>
+
+        </div>
+
+        <hr>
+
+        {% endfor %}
+
+
+    </div>
+
+</body>
+
+</html>

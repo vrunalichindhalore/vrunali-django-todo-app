@@ -1,0 +1,91 @@
+body {
+    background: linear-gradient(135deg, #c23ccf, #b43fd8);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 90%;
+    margin: 20px auto;
+}
+
+h1 {
+    text-align: center;
+    color: black;
+    margin-bottom: 30px;
+}
+
+/* Form */
+form {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+input[type="text"] {
+    width: 300px;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: #28a745;
+    color: white;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #218838;
+}
+
+/* Task Card */
+.task {
+    background-color: #f5f5f5;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    border-left: 5px solid #2196f3;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.task h3 {
+    margin-top: 0;
+    font-size: 28px;
+}
+
+/* Status */
+.completed {
+    color: green;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.pending {
+    color: #ff6f00;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* Links */
+.task a {
+    text-decoration: none;
+    margin-right: 15px;
+    font-weight: bold;
+}
+
+.task a:hover {
+    text-decoration: underline;
+}
+
+/* Horizontal Line */
+hr {
+    border: none;
+    height: 1px;
+    background-color: rgba(255,255,255,0.4);
+}
